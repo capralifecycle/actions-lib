@@ -227,7 +227,7 @@ jobs:
             --query "Arn" \
             --output text
           )"
-          echo "$got" | grep -q "^$ASSERT_EXPECTED"
+          [[ "$got" == "$ASSERT_EXPECTED"* ]]
       ######################################################
       #
       # test: slack-notify

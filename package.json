@@ -6,7 +6,7 @@
   },
   "overrides": {
     "semantic-release": {
-      "@semantic-release/npm": "13.2.0"
+      "@semantic-release/npm": "14.0.0"
     }
   },
   "devDependencies": {

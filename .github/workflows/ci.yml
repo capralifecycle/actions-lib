@@ -35,7 +35,7 @@ jobs:
       - name: "mise - install tools"
         uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd # v5.6.1
         with:
-          version: 2026.12.9
+          version: 2026.12.10
           install: true # run mise install
           cache: true
 
@@ -65,7 +65,7 @@ jobs:
       - name: "mise - install tools"
         uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd # v5.6.1
         with:
-          version: 2026.12.9
+          version: 2026.12.10
           install: true # run mise install
           cache: true
       - name: "install dependencies"
